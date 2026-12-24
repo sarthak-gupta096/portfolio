@@ -1,7 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.dev/config/
+// Relative base, so the build works at /portfolio/, on a custom domain, or anywhere else.
 export default defineConfig({
+  base: './',
   plugins: [react()],
 })
